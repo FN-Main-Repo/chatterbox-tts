@@ -1,0 +1,6 @@
+output/*
+voices/*
+.venv/
+__pycache__/
+*.pyc
+venv/
